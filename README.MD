@@ -4,7 +4,7 @@ I love building cool stuff on the web,  and gaming when I'm not coding 😎
 
 # About Me
 
-* 🔧 I’m currently developing **Wisper**
+* 🔧 I’m currently developing **Freelivo**
 * 🕶️ *Wisper is an anonymous, freedom-of-speech focused whisper-based platform (still under development)*
 * 🧠 Always learning & improving, currently diving deeper into **React** and **Tailwind CSS**
 * 🤝 Open to collaboration & open-source work

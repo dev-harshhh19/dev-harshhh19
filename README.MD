@@ -1,4 +1,4 @@
-<img src="asci-art.png" align="left" width="400">
+<img src="ascii-art.png" align="left" width="400">
 
 <samp>
 <b>harshad@dev-harshhh19</b>:~$ profile

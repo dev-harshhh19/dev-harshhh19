@@ -1,69 +1,137 @@
-# 👋 Hey, I’m Harshad!
+<table border="0" cellpadding="0" cellspacing="0">
+  <tr>
+    <td valign="top" width="380">
+      <img src="asci-img.png" alt="ASCII Art Portrait" width="100%" />
+    </td>
+    <td valign="top">
+      <pre>
+<b>harshad@dev-harshhh19</b>:<b>~</b>$ profile
+─────────────────────────────────────────────────────────────
+<b>Focus</b> ................................. Full-Stack Development
+                                        Cloud & Backend Systems
+                                        Modern Web Applications
+                                        UI/UX & Performance
 
-I love building cool stuff on the web,  and gaming when I'm not coding 😎
+<b>Specialization</b> ........................ React / Next.js Ecosystem
+                                        TypeScript / Node.js
+                                        PostgreSQL / MongoDB
+                                        RESTful & Real-Time APIs
 
-# About Me
+<b>Currently</b> ............................. Building Scalable Web Apps
+                                        Refining Cloud Architecture
+                                        Shipping Production Systems
 
-* 🔧 I’m currently developing **Freelivo**
-* 🕶️ *Wisper is an anonymous, freedom-of-speech focused whisper-based platform (still under development)*
-* 🧠 Always learning & improving, currently diving deeper into **React** and **Tailwind CSS**
-* 🤝 Open to collaboration & open-source work
-* 🌐 Check all my work here: **[harshadnikam.me](https://harshadnikam.me)**
-* 💬 Free to ask me about **React, JS, Node, Express, Mongo, Supabase, Git, JWT**
-* 🎮 Enjoy coding, motorsports games & gaming during free time
+<b>Interests</b> ............................. Distributed Systems
+                                        Developer Tooling
+                                        Cloud Infrastructure & DevOps
+                                        Open Source & Automation
+                                        Motorsports & Sim Racing
 
- 
+<b>Currently Building</b> .................... Freelivo (Invoicing SaaS)
+                                        TomMC Discord Automation
+                                        Wisper (Anonymous Platform)
+
+<b>Tech Stack</b> ............................ TypeScript, JavaScript, Python
+                                        React, Next.js, Tailwind CSS
+                                        Node.js, Express, Socket.io
+                                        PostgreSQL, MongoDB, Supabase
+                                        Docker, Linux, Git, Prisma ORM
+
+<b>Location</b> .............................. India
+<b>Portfolio</b> ............................. <a href="https://harshadnikam.me">harshadnikam.me</a>
+<b>GitHub</b> ................................ <a href="https://github.com/dev-harshhh19">github.com/dev-harshhh19</a>
+<b>LinkedIn</b> .............................. <a href="https://linkedin.com/in/harshad-nikam-311734281">linkedin.com/in/harshad-nikam-311734281</a>
+<b>Email</b> ................................. <a href="mailto:hi@harshadnikam.me">hi@harshadnikam.me</a>
+      </pre>
+    </td>
+  </tr>
+</table>
+
+---
+
+```bash
+harshad@dev-harshhh19:~$ harshad --list-projects --deployed
+```
+
+```text
+[01] Freelivo           | Invoicing & Client Management SaaS
+     Stack              | Next.js 16, TypeScript, PostgreSQL, Prisma, Cloudflare R2, Stripe, Razorpay
+     URL                | https://freelivo.tech/
+
+[02] TomMC Aternos Bot  | Minecraft Automation & Direct Server Monitoring
+     Stack              | TypeScript, Puppeteer, Node.js, Express, Docker
+     Repository         | https://github.com/dev-harshhh19/Discord-BOT
+
+[03] Code X             | Client-Side Cryptographic Cipher Suite
+     Stack              | Next.js, TypeScript, Tailwind CSS
+     Repository         | https://github.com/dev-harshhh19/Code-X
+     URL                | https://code-x-orian.vercel.app/
+
+[04] ProjectFlow        | Real-Time Collaborative Task & Board Manager
+     Stack              | React, Node.js, Socket.io, PostgreSQL
+     Repository         | https://github.com/dev-harshhh19/ProjectFlow
+     URL                | https://project-flow-dev.vercel.app/
+
+[05] Gamiex             | E-Commerce Platform for Gaming Hardware
+     Stack              | React, Node.js, Express, MongoDB, Stripe
+     Repository         | https://github.com/dev-harshhh19/Gamiex
+     URL                | https://gamiex.vercel.app/
+
+[06] FuelSim            | Physics-Based Gas Station Pump Simulator
+     Stack              | JavaScript, HTML5 Canvas API, CSS3
+     Repository         | https://github.com/dev-harshhh19/FuelSim-Gas-Station-Pump-Simulator/
+     URL                | https://fuelsim.netlify.app/
+```
+
+---
+
+```bash
+harshad@dev-harshhh19:~$ harshad --skills --table
+```
+
+```text
++-----------------------+-----------------------------------------------------------------------+
+| Category              | Technologies & Frameworks                                             |
++-----------------------+-----------------------------------------------------------------------+
+| Languages             | TypeScript, JavaScript, Python, C, C++, C#                            |
+| Frontend              | React, Next.js, Tailwind CSS, HTML5, CSS3, Framer Motion, GSAP        |
+| Backend & Real-Time   | Node.js, Express, Socket.io, REST APIs, Webhooks                      |
+| Databases & ORM       | PostgreSQL, MongoDB, Supabase, Prisma ORM                             |
+| Cloud & Tooling       | Docker, Linux, Cloudflare R2, Vercel, Git, GitHub Actions, Postman    |
++-----------------------+-----------------------------------------------------------------------+
+```
+
+---
+
+```bash
+harshad@dev-harshhh19:~$ harshad --stats --metrics
+```
 
 <div align="center">
-
-<!-- Visitor Badge -->
 
 <a href="https://visitorbadge.io/status?path=dev-harshhh19">
-  <img src="https://api.visitorbadge.io/api/visitors?path=dev-harshhh19&label=VISITORS&labelColor=%23000&countColor=%230A0209" />
-</a>  
-
-<br>
-
-<!-- Socials (Black Theme) -->
-
-<a href="https://www.linkedin.com/in/harshad-nikam06/">
- <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
+  <img src="https://api.visitorbadge.io/api/visitors?path=dev-harshhh19&label=VISITORS&labelColor=%23000000&countColor=%231a1a1a" alt="Visitor Count" />
 </a>
 
-<a href="http://harshadnikam.me/">
- <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=Firefox&logoColor=ffffff" />
-</a>
+<br><br>
 
-<a href="mailto:harshadnikam7516@outlook.com">
- <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=EA4335" />
-</a>
-
-<a href="https://twitter.com/not_harshad_19">
- <img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=ffffff" />
+<a href="https://github.com/dev-harshhh19">
+  <img src="https://git-hub-stats-card-generator.vercel.app/api/svg?username=dev-harshhh19&type=languages&theme=github&chart=bars" alt="Languages Statistics" />
 </a>
 
 </div>
 
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" />
+---
 
-# Skiils <img src='https://user-images.githubusercontent.com/74038190/206662607-d9e7591e-bbf9-42f9-9386-29efc927bc16.gif' width="40"> 
+```bash
+harshad@dev-harshhh19:~$ harshad --contact --endpoints
+```
 
-<img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=61DAFB"/><img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/><img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=007ACC"/><img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=node.js&logoColor=8CC84B"/><img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=ffffff"/><img src="https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=4EA94B"/><img src="https://img.shields.io/badge/Supabase-000000?style=for-the-badge&logo=supabase&logoColor=3ECF8E"/><img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=F05033"/><img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=ffffff"/><img src="https://img.shields.io/badge/TailwindCSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8"/><img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=1572B6"/><img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=E34F26"/><img src="https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=00599C" alt="C"><img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python"><img src="https://img.shields.io/badge/C%23-000000?style=for-the-badge&logo=csharp&logoColor=239120" alt="C#"><img src="https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++"><img src="https://img.shields.io/badge/VSCode-000000?style=for-the-badge&logo=visualstudiocode&logoColor=0078D4"/><img src="https://img.shields.io/badge/Postman-000000?style=for-the-badge&logo=postman&logoColor=FF6C37"/><img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=FCC624"/>
-
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" />
-
-# GitHub Stats:
-![dev-harshhh19's Language stats](https://git-hub-stats-card-generator.vercel.app/api/svg?username=dev-harshhh19&type=languages&theme=github&chart=bars)
-</div>
-
- 
-
-# 💰 Support My Work
-
-<div align="center">
-
-[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-000000?style=for-the-badge\&logo=buy-me-a-coffee\&logoColor=%23ffdd00)](https://buymeacoffee.com/dev.harshhh)
-[![PayPal](https://img.shields.io/badge/PayPal-000000?style=for-the-badge\&logo=paypal\&logoColor=%2300457C)](https://paypal.me/HarshadNikam388)
-[![Sponsor](https://img.shields.io/badge/Sponsor-000000?style=for-the-badge&logo=githubsponsors&logoColor=EA4AAA)](https://github.com/sponsors/dev-harshhh19)
-
-</div>
+```text
+[Website]     https://harshadnikam.me
+[Email]       hi@harshadnikam.me / harshadnikam7516@outlook.com
+[LinkedIn]    https://linkedin.com/in/harshad-nikam-311734281
+[GitHub]      https://github.com/dev-harshhh19
+[Twitter/X]   https://twitter.com/not_harshad_19
+[Resume]      https://cdn.harshadnikam.me/Harshad-Nikam-Resume.pdf
+```

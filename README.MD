@@ -44,5 +44,6 @@ Most of my work lives on my portfolio, with case studies and architecture notes 
 <a href="https://www.harshadnikam.com/hire-me"><img src="https://img.shields.io/badge/Hire%20Me-0E0E10?style=for-the-badge&logo=readme&logoColor=white" alt="Hire Me" /></a>
 <a href="https://www.linkedin.com/in/harshadnikam19"><img src="https://img.shields.io/badge/LinkedIn-0E0E10?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:hi@harshadnikam.com"><img src="https://img.shields.io/badge/Email-0E0E10?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.harshadnikam.com/blog"><img src="https://img.shields.io/badge/Blog-0E0E10?style=for-the-badge&logo=rss&logoColor=white" alt="Blog" /></a>
 
 </div>
